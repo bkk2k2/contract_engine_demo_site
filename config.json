@@ -1,4 +1,4 @@
 {
-  "apiBase": "https://finished-vista-market-dawn.trycloudflare.com",
+  "apiBase": "https://api.trycloudflare.com",
   "restart": false
 }
