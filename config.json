@@ -1,4 +1,4 @@
 {
-  "apiBase": "",
+  "apiBase": "https://vhs-gods-drag-duck.trycloudflare.com",
   "restart": false
 }
