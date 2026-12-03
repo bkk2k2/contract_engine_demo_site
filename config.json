@@ -1,4 +1,4 @@
 {
-  "apiBase": "",
+  "apiBase": "https://hazardous-vancouver-scuba-mpg.trycloudflare.com",
   "restart": false
 }
