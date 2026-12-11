@@ -1,4 +1,4 @@
 {
-  "apiBase": "",
+  "apiBase": "https://solar-termination-description-extensive.trycloudflare.com",
   "restart": false
 }
