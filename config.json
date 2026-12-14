@@ -1,4 +1,4 @@
 {
-  "apiBase": "https://crops-harry-quizzes-gaming.trycloudflare.com",
+  "apiBase": "https://api.trycloudflare.com",
   "restart": false
 }
