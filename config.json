@@ -1,4 +1,4 @@
 {
-  "apiBase": "https://judges-ash-assuming-belle.trycloudflare.com",
+  "apiBase": "https://api.trycloudflare.com",
   "restart": false
 }
