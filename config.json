@@ -1,4 +1,4 @@
 {
-  "apiBase": "https://album-institution-ever-ltd.trycloudflare.com",
+  "apiBase": "https://api.trycloudflare.com",
   "restart": false
 }
